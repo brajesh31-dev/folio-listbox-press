@@ -1,0 +1,3 @@
+# Verification
+
+Independent model list/set oracle checks all1024 states and five operations; all1,048,576 applied/draft pairs (1,047,552 changed) and malformed input/receipt mismatch. Hosted eight Chromium journeys from home test native multiple/optgroup disabled properties and actual selectedOptions/FormData, inherited disabled, keyboard Home/Shift+ArrowDown, touch buttons, add/clear and retained flags, actual SVG stroke/coordinates, no-op/history, Undo/Reset, all routes/custom404, strict viewport width, first-party GET and no page errors. Pages gated on tests; CodeQL full JS extraction and Actions. Actual results pending hosted execution.
